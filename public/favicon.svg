@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Ribbon/Bow Icon - Purple/Magenta Gift Bow -->
+  <g fill="none" stroke="#9D3567" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Central knot -->
+    <circle cx="32" cy="32" r="4" fill="#9D3567"/>
+    
+    <!-- Top left loop -->
+    <path d="M 32 28 Q 22 22 16 16 Q 22 22 32 28" />
+    
+    <!-- Top right loop -->
+    <path d="M 32 28 Q 42 22 48 16 Q 42 22 32 28" />
+    
+    <!-- Bottom left loop -->
+    <path d="M 32 36 Q 22 42 16 48 Q 22 42 32 36" />
+    
+    <!-- Bottom right loop -->
+    <path d="M 32 36 Q 42 42 48 48 Q 42 42 32 36" />
+    
+    <!-- Horizontal ribbon tail (right) -->
+    <line x1="36" y1="32" x2="54" y2="32" />
+    
+    <!-- Vertical ribbon tail (bottom) -->
+    <line x1="32" y1="36" x2="32" y2="54" />
+  </g>
+</svg>
+

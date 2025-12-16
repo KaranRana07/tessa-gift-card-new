@@ -1,0 +1,22 @@
+# node
+node_modules/
+dist/
+build/
+
+# env
+.env
+.env.local
+.env.development
+.env.production
+
+# logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+.dockerignore
+tessa_gift_card/
